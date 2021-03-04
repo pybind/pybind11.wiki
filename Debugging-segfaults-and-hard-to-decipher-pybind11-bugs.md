@@ -119,4 +119,4 @@ Program received signal SIGSEGV, Segmentation fault.
 
 Sometimes, it may be easier to test a program with an embedded interpreter.
 
-TODO(eric): Add an exampel.
+TODO(eric): Add an example.
