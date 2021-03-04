@@ -114,3 +114,9 @@ Program received signal SIGSEGV, Segmentation fault.
 160                 *value = 0xbadf00d;
 (gdb)
 ```
+
+## GDB on C++ Programs with an Embedded Interpreter
+
+Sometimes, it may be easier to test a program with an embedded interpreter.
+
+TODO(eric): Add an exampel.
